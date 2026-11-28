@@ -53,12 +53,25 @@ Completed a detailed data sourcing strategy covering:
 - Government of India consumption data
 - Data quality assessment
 - Data preprocessing and EDA planning
+- 
 
 - Week 3 Progress
+- 
 - [x] Week 1: Data Science Orientation & Business Problem Definition
 - [x] Week 2: Data Identification, Sourcing Strategy & Initial Analysis Planning
 - [x] Week 3: Data Collection, Cleaning & Exploratory Data Analysis
 - [ ] Week 4: Feature Engineering and Customer Segmentation
+
+Week 4 Progress
+- 
+- [x] Week 1: Data Science Orientation & Business Problem Definition
+- [x] Week 2: Data Identification, Sourcing Strategy & Initial Analysis Planning
+- [x] Week 3: Data Collection, Cleaning & Exploratory Data Analysis
+- [x] Week 4: Feature Engineering and Customer Segmentation
+- [ ] Week 5: Machine Learning Model Development
+
+      
+## Author
 ## Author
 Arnav Rawat
 
