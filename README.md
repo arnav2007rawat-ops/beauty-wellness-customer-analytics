@@ -40,6 +40,7 @@ Project Progress
 - [ ] Week 6: Model Evaluation and Business Insights
 
 Week 2 Progress
+-
 - [x] Week 1: Data Science Orientation & Business Problem Definition
 - [x] Week 2: Data Identification, Sourcing Strategy & Initial Analysis Planning
 - [ ] Week 3: Data Collection, Cleaning & Exploratory Data Analysis
@@ -55,7 +56,7 @@ Completed a detailed data sourcing strategy covering:
 - Data preprocessing and EDA planning
 - 
 
-- Week 3 Progress
+ Week 3 Progress
 - 
 - [x] Week 1: Data Science Orientation & Business Problem Definition
 - [x] Week 2: Data Identification, Sourcing Strategy & Initial Analysis Planning
