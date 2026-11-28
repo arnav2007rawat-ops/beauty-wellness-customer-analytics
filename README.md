@@ -30,14 +30,6 @@ This project explores how customer transaction history, purchase frequency, prod
 - SQL
 - Power BI
 
-### Project Progress
-- [x] Week 1: Industry Research and Business Problem Definition
-- [ ] Week 2: Dataset Collection and Data Understanding
-- [ ] Week 3: Data Cleaning and Exploratory Data Analysis
-- [ ] Week 4: Feature Engineering and Customer Segmentation
-- [ ] Week 5: Machine Learning Model Development
-- [ ] Week 6: Model Evaluation and Business Insights
-## Internship Progress
 
 - [x] Week 1: Data Science Orientation & Business Problem Definition
 - [x] Week 2: Data Identification, Sourcing Strategy & Initial Analysis Planning
