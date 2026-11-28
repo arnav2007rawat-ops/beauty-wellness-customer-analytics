@@ -29,8 +29,17 @@ This project explores how customer transaction history, purchase frequency, prod
 - Scikit-learn
 - SQL
 - Power BI
+- 
+Project Progress
 
+- [x] Week 1: Industry Research and Business Problem Definition
+- [ ] Week 2: Dataset Collection and Data Understanding
+- [ ] Week 3: Data Cleaning and Exploratory Data Analysis
+- [ ] Week 4: Feature Engineering and Customer Segmentation
+- [ ] Week 5: Machine Learning Model Development
+- [ ] Week 6: Model Evaluation and Business Insights
 
+Week 2 Progress
 - [x] Week 1: Data Science Orientation & Business Problem Definition
 - [x] Week 2: Data Identification, Sourcing Strategy & Initial Analysis Planning
 - [ ] Week 3: Data Collection, Cleaning & Exploratory Data Analysis
@@ -44,6 +53,12 @@ Completed a detailed data sourcing strategy covering:
 - Government of India consumption data
 - Data quality assessment
 - Data preprocessing and EDA planning
+
+- Week 3 Progress
+- [x] Week 1: Data Science Orientation & Business Problem Definition
+- [x] Week 2: Data Identification, Sourcing Strategy & Initial Analysis Planning
+- [x] Week 3: Data Collection, Cleaning & Exploratory Data Analysis
+- [ ] Week 4: Feature Engineering and Customer Segmentation
 ## Author
 Arnav Rawat
 
