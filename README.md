@@ -37,9 +37,24 @@ This project explores how customer transaction history, purchase frequency, prod
 - [ ] Week 4: Feature Engineering and Customer Segmentation
 - [ ] Week 5: Machine Learning Model Development
 - [ ] Week 6: Model Evaluation and Business Insights
+## Internship Progress
 
+- [x] Week 1: Data Science Orientation & Business Problem Definition
+- [x] Week 2: Data Identification, Sourcing Strategy & Initial Analysis Planning
+- [ ] Week 3: Data Collection, Cleaning & Exploratory Data Analysis
+
+### Week 2 Deliverables
+Completed a detailed data sourcing strategy covering:
+- UCI Online Retail II dataset
+- Sephora beauty product and review data
+- Open Beauty Facts
+- Google Trends
+- Government of India consumption data
+- Data quality assessment
+- Data preprocessing and EDA planning
 ## Author
 Arnav Rawat
+
 
 B.Tech – Computer Science & Engineering
 
