@@ -73,7 +73,6 @@ Week 4 Progress
 
       
 ## Author
-## Author
 Arnav Rawat
 
 
